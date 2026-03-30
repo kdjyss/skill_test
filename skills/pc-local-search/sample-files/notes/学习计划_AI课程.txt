@@ -1,0 +1,12 @@
+AI/ML学习路径
+
+第一阶段（已完成）：Python基础、NumPy和Pandas数据处理、Matplotlib可视化
+第二阶段（进行中）：吴恩达Machine Learning Specialization，目前看到第二课Week3，正在学决策树和随机森林
+第三阶段（计划）：深度学习专项课程，重点学CNN和Transformer架构
+
+本周学习笔记：
+- 随机森林通过Bagging策略减少过拟合，每棵树只看部分特征和部分样本
+- XGBoost和LightGBM是面试高频考点，需要理解梯度提升的核心思想
+- 实践项目想法：用Kaggle的房价预测数据集练手，尝试特征工程和模型调优
+
+资源收藏：fast.ai的practical deep learning课程评价很高，排在下一步学习清单里

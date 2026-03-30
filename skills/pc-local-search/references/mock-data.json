@@ -1,0 +1,496 @@
+{
+  "categories": {
+    "documents": {
+      "label": "文档",
+      "icon": "📄",
+      "items": [
+        {
+          "id": "doc-001",
+          "title": "Q1季度销售报告.txt",
+          "type": "spreadsheet",
+          "icon": "📊",
+          "path": "sample-files/documents/Q1季度销售报告.txt",
+          "preview": "2026年Q1各区域销售数据汇总，华东区同比增长23%，华南区增长15%，总营收达到3.2亿元",
+          "tags": ["报告", "销售", "季度", "Q1", "2026", "营收"],
+          "modified": "2026-03-15",
+          "size": "2.4 MB"
+        },
+        {
+          "id": "doc-002",
+          "title": "产品需求文档_v2.md",
+          "type": "document",
+          "icon": "📄",
+          "path": "sample-files/documents/产品需求文档_v2.md",
+          "preview": "智慧办公APP v2.0产品需求说明，新增日程智能推荐、文件协同编辑、语音转文字功能",
+          "tags": ["产品", "需求", "PRD", "APP", "智慧办公"],
+          "modified": "2026-03-10",
+          "size": "856 KB"
+        },
+        {
+          "id": "doc-003",
+          "title": "技术架构设计方案.md",
+          "type": "document",
+          "icon": "📄",
+          "path": "sample-files/documents/技术架构设计方案.md",
+          "preview": "基于微服务的系统架构设计，采用Spring Cloud + K8s部署方案，支持百万级并发",
+          "tags": ["技术", "架构", "微服务", "设计", "方案"],
+          "modified": "2026-03-08",
+          "size": "1.2 MB"
+        },
+        {
+          "id": "doc-004",
+          "title": "员工手册2026版.txt",
+          "type": "document",
+          "icon": "📄",
+          "path": "sample-files/documents/员工手册2026版.txt",
+          "preview": "公司规章制度、考勤管理、薪酬福利、晋升通道、培训发展等内容汇总",
+          "tags": ["员工", "手册", "制度", "规章", "人事"],
+          "modified": "2026-01-05",
+          "size": "3.1 MB"
+        },
+        {
+          "id": "doc-005",
+          "title": "2026年度预算表.txt",
+          "type": "spreadsheet",
+          "icon": "📊",
+          "path": "sample-files/documents/2026年度预算表.txt",
+          "preview": "各部门2026年度预算分配，研发部预算1200万，市场部800万，运营部500万",
+          "tags": ["预算", "财务", "年度", "2026", "部门"],
+          "modified": "2026-01-20",
+          "size": "1.8 MB"
+        },
+        {
+          "id": "doc-006",
+          "title": "项目汇报PPT大纲.txt",
+          "type": "presentation",
+          "icon": "📑",
+          "path": "sample-files/documents/项目汇报PPT大纲.txt",
+          "preview": "Q1项目进展汇报提纲：项目背景、里程碑完成情况、风险与问题、下阶段计划",
+          "tags": ["汇报", "PPT", "项目", "季度", "进展", "报告"],
+          "modified": "2026-03-20",
+          "size": "560 KB"
+        },
+        {
+          "id": "doc-007",
+          "title": "合作协议模板.txt",
+          "type": "document",
+          "icon": "📄",
+          "path": "sample-files/documents/合作协议模板.txt",
+          "preview": "商务合作协议标准模板，包含合作范围、权利义务、保密条款、违约责任等",
+          "tags": ["合同", "协议", "模板", "商务", "法务"],
+          "modified": "2026-02-15",
+          "size": "245 KB"
+        },
+        {
+          "id": "doc-008",
+          "title": "API接口文档.md",
+          "type": "document",
+          "icon": "📄",
+          "path": "sample-files/documents/API接口文档.md",
+          "preview": "RESTful API接口说明文档，包含用户认证、数据查询、文件上传等接口定义",
+          "tags": ["API", "接口", "技术", "文档", "开发"],
+          "modified": "2026-03-22",
+          "size": "920 KB"
+        },
+        {
+          "id": "doc-009",
+          "title": "市场推广方案.txt",
+          "type": "document",
+          "icon": "📄",
+          "path": "sample-files/documents/市场推广方案.txt",
+          "preview": "Q2市场推广计划，覆盖线上信息流广告、KOL合作、线下展会三大渠道，预算200万",
+          "tags": ["市场", "推广", "方案", "广告", "营销"],
+          "modified": "2026-03-18",
+          "size": "1.5 MB"
+        },
+        {
+          "id": "doc-010",
+          "title": "年终总结与规划.txt",
+          "type": "document",
+          "icon": "📄",
+          "path": "sample-files/documents/年终总结与规划.txt",
+          "preview": "2025年工作成果回顾、关键指标达成情况、2026年战略规划与重点目标",
+          "tags": ["总结", "规划", "年终", "2025", "2026", "战略", "报告"],
+          "modified": "2026-01-10",
+          "size": "2.0 MB"
+        }
+      ]
+    },
+    "gallery": {
+      "label": "图库",
+      "icon": "🖼️",
+      "items": [
+        {
+          "id": "gal-001",
+          "title": "团队合照_年会.txt",
+          "type": "photo",
+          "icon": "📷",
+          "path": "sample-files/gallery/团队合照_年会.txt",
+          "preview": "2026年公司年会全员合照，地点：北京国贸大酒店宴会厅，共128人参加",
+          "tags": ["团队", "合照", "年会", "公司"],
+          "modified": "2026-01-18",
+          "size": "5.2 MB"
+        },
+        {
+          "id": "gal-002",
+          "title": "产品截图_v2.1.txt",
+          "type": "screenshot",
+          "icon": "📱",
+          "path": "sample-files/gallery/产品截图_v2.1.txt",
+          "preview": "智慧办公APP v2.1版本主界面截图，展示新版日程管理和文件协同功能",
+          "tags": ["产品", "截图", "APP", "界面", "v2.1"],
+          "modified": "2026-03-12",
+          "size": "1.8 MB"
+        },
+        {
+          "id": "gal-003",
+          "title": "白板讨论记录.txt",
+          "type": "photo",
+          "icon": "📷",
+          "path": "sample-files/gallery/白板讨论记录.txt",
+          "preview": "技术方案讨论白板照片，包含系统架构图、数据流向图和API设计草稿",
+          "tags": ["白板", "讨论", "技术", "架构", "设计"],
+          "modified": "2026-03-08",
+          "size": "3.4 MB"
+        },
+        {
+          "id": "gal-004",
+          "title": "三亚出差风景.txt",
+          "type": "photo",
+          "icon": "📷",
+          "path": "sample-files/gallery/三亚出差风景.txt",
+          "preview": "三亚出差期间拍摄的海滩风景照，亚龙湾日落景色",
+          "tags": ["出差", "三亚", "风景", "旅行", "海滩"],
+          "modified": "2026-02-20",
+          "size": "4.6 MB"
+        },
+        {
+          "id": "gal-005",
+          "title": "办公室装修效果图.txt",
+          "type": "image",
+          "icon": "🖼️",
+          "path": "sample-files/gallery/办公室装修效果图.txt",
+          "preview": "新办公区装修3D效果图，开放式工位+独立会议室+休息区设计",
+          "tags": ["办公室", "装修", "效果图", "设计"],
+          "modified": "2026-02-28",
+          "size": "8.1 MB"
+        },
+        {
+          "id": "gal-006",
+          "title": "用户调研现场.txt",
+          "type": "photo",
+          "icon": "📷",
+          "path": "sample-files/gallery/用户调研现场.txt",
+          "preview": "用户访谈现场照片，产品团队在上海客户办公室进行需求调研",
+          "tags": ["用户", "调研", "访谈", "产品", "上海"],
+          "modified": "2026-03-05",
+          "size": "2.9 MB"
+        },
+        {
+          "id": "gal-007",
+          "title": "产品发布会现场.txt",
+          "type": "photo",
+          "icon": "📷",
+          "path": "sample-files/gallery/产品发布会现场.txt",
+          "preview": "智慧办公2.0产品发布会现场照片，CEO发表主题演讲，200余位嘉宾到场",
+          "tags": ["发布会", "产品", "活动", "演讲"],
+          "modified": "2026-03-25",
+          "size": "6.3 MB"
+        },
+        {
+          "id": "gal-008",
+          "title": "周末团建活动.txt",
+          "type": "photo",
+          "icon": "📷",
+          "path": "sample-files/gallery/周末团建活动.txt",
+          "preview": "研发部周末团建活动照片，密室逃脱+烧烤聚餐，地点：北京怀柔",
+          "tags": ["团建", "活动", "团队", "周末"],
+          "modified": "2026-03-16",
+          "size": "3.7 MB"
+        }
+      ]
+    },
+    "notes": {
+      "label": "备忘录",
+      "icon": "📝",
+      "items": [
+        {
+          "id": "note-001",
+          "title": "购物清单.txt",
+          "type": "note",
+          "icon": "📝",
+          "path": "sample-files/notes/购物清单.txt",
+          "preview": "周末采购清单：牛奶、鸡蛋、全麦面包、西兰花、三文鱼、酸奶、坚果",
+          "tags": ["购物", "清单", "生活", "采购"],
+          "modified": "2026-03-28",
+          "size": "1.2 KB"
+        },
+        {
+          "id": "note-002",
+          "title": "读书笔记_三体.txt",
+          "type": "note",
+          "icon": "📝",
+          "path": "sample-files/notes/读书笔记_三体.txt",
+          "preview": "《三体》读后感：黑暗森林法则的哲学思考，技术爆炸与文明演化的关系",
+          "tags": ["读书", "笔记", "三体", "科幻", "刘慈欣"],
+          "modified": "2026-03-01",
+          "size": "4.5 KB"
+        },
+        {
+          "id": "note-003",
+          "title": "项目灵感记录.txt",
+          "type": "note",
+          "icon": "💡",
+          "path": "sample-files/notes/项目灵感记录.txt",
+          "preview": "新产品创意：AI驱动的智能会议助手，自动生成会议纪要并追踪行动项",
+          "tags": ["灵感", "创意", "产品", "AI", "idea"],
+          "modified": "2026-03-19",
+          "size": "3.2 KB"
+        },
+        {
+          "id": "note-004",
+          "title": "每日站会要点.txt",
+          "type": "note",
+          "icon": "📝",
+          "path": "sample-files/notes/每日站会要点.txt",
+          "preview": "本周站会要点：搜索功能开发进度80%，UI评审待安排，后端接口联调中",
+          "tags": ["站会", "每日", "进度", "工作", "开发"],
+          "modified": "2026-03-27",
+          "size": "2.8 KB"
+        },
+        {
+          "id": "note-005",
+          "title": "旅行攻略_日本.txt",
+          "type": "note",
+          "icon": "✈️",
+          "path": "sample-files/notes/旅行攻略_日本.txt",
+          "preview": "日本东京+京都7日游攻略：签证准备、交通卡购买、必去景点、美食推荐",
+          "tags": ["旅行", "日本", "攻略", "东京", "京都"],
+          "modified": "2026-02-25",
+          "size": "6.1 KB"
+        },
+        {
+          "id": "note-006",
+          "title": "健身计划.txt",
+          "type": "note",
+          "icon": "💪",
+          "path": "sample-files/notes/健身计划.txt",
+          "preview": "每周健身安排：周一胸肌、周三背部、周五腿部，有氧穿插，目标体脂降至15%",
+          "tags": ["健身", "计划", "运动", "训练", "健康"],
+          "modified": "2026-03-03",
+          "size": "1.8 KB"
+        },
+        {
+          "id": "note-007",
+          "title": "Bug修复笔记.txt",
+          "type": "note",
+          "icon": "🐛",
+          "path": "sample-files/notes/Bug修复笔记.txt",
+          "preview": "搜索接口偶发超时问题排查：原因是ES索引碎片过多导致查询变慢，已通过force merge修复",
+          "tags": ["Bug", "修复", "技术", "搜索", "ES", "性能"],
+          "modified": "2026-03-21",
+          "size": "3.5 KB"
+        },
+        {
+          "id": "note-008",
+          "title": "学习计划_AI课程.txt",
+          "type": "note",
+          "icon": "📚",
+          "path": "sample-files/notes/学习计划_AI课程.txt",
+          "preview": "AI/ML学习路径：吴恩达深度学习课程→Transformer论文精读→LLM微调实践",
+          "tags": ["学习", "AI", "课程", "深度学习", "LLM"],
+          "modified": "2026-03-10",
+          "size": "2.4 KB"
+        }
+      ]
+    },
+    "calendar": {
+      "label": "日历",
+      "icon": "📅",
+      "items": [
+        {
+          "id": "cal-001",
+          "title": "周一团队例会.txt",
+          "type": "event",
+          "icon": "📅",
+          "path": "sample-files/calendar/周一团队例会.txt",
+          "preview": "每周一上午10:00-11:00，3楼会议室A，全员参加，汇报本周工作计划",
+          "tags": ["例会", "周一", "团队", "每周", "工作"],
+          "modified": "2026-03-24",
+          "size": "0.8 KB"
+        },
+        {
+          "id": "cal-002",
+          "title": "Q1季度复盘.txt",
+          "type": "event",
+          "icon": "📅",
+          "path": "sample-files/calendar/Q1季度复盘.txt",
+          "preview": "2026年3月31日 14:00-17:00，大会议室，Q1目标完成情况回顾与Q2规划",
+          "tags": ["季度", "复盘", "Q1", "目标", "规划"],
+          "modified": "2026-03-20",
+          "size": "1.1 KB"
+        },
+        {
+          "id": "cal-003",
+          "title": "牙科预约.txt",
+          "type": "reminder",
+          "icon": "⏰",
+          "path": "sample-files/calendar/牙科预约.txt",
+          "preview": "4月2日下午2:30，北京协和口腔医院，洗牙+检查，记得带医保卡",
+          "tags": ["牙科", "预约", "医院", "健康", "提醒"],
+          "modified": "2026-03-25",
+          "size": "0.5 KB"
+        },
+        {
+          "id": "cal-004",
+          "title": "项目截止日.txt",
+          "type": "deadline",
+          "icon": "🔴",
+          "path": "sample-files/calendar/项目截止日.txt",
+          "preview": "智慧办公v2.1版本提测截止日：4月10日，需完成全部核心功能开发和单元测试",
+          "tags": ["截止", "项目", "deadline", "提测", "v2.1"],
+          "modified": "2026-03-18",
+          "size": "0.6 KB"
+        },
+        {
+          "id": "cal-005",
+          "title": "生日提醒_小王.txt",
+          "type": "reminder",
+          "icon": "🎂",
+          "path": "sample-files/calendar/生日提醒_小王.txt",
+          "preview": "4月5日是产品组小王的生日，记得准备蛋糕和团队祝福",
+          "tags": ["生日", "提醒", "小王", "团队"],
+          "modified": "2026-03-28",
+          "size": "0.3 KB"
+        },
+        {
+          "id": "cal-006",
+          "title": "出差行程_上海.txt",
+          "type": "event",
+          "icon": "✈️",
+          "path": "sample-files/calendar/出差行程_上海.txt",
+          "preview": "4月7-9日上海出差，拜访合作伙伴，航班CA1515 07:30起飞，入住浦东嘉里酒店",
+          "tags": ["出差", "上海", "行程", "航班", "酒店"],
+          "modified": "2026-03-26",
+          "size": "0.9 KB"
+        },
+        {
+          "id": "cal-007",
+          "title": "技术培训.txt",
+          "type": "event",
+          "icon": "📅",
+          "path": "sample-files/calendar/技术培训.txt",
+          "preview": "4月3日 15:00-17:00，线上直播，主题：大模型在企业场景的应用实践",
+          "tags": ["培训", "技术", "大模型", "AI", "学习"],
+          "modified": "2026-03-22",
+          "size": "0.7 KB"
+        },
+        {
+          "id": "cal-008",
+          "title": "绩效面谈.txt",
+          "type": "event",
+          "icon": "📅",
+          "path": "sample-files/calendar/绩效面谈.txt",
+          "preview": "4月8日 10:00-11:00，与直属leader进行Q1绩效面谈，准备自评和成果数据",
+          "tags": ["绩效", "面谈", "考核", "Q1", "评估"],
+          "modified": "2026-03-27",
+          "size": "0.4 KB"
+        }
+      ]
+    },
+    "meetings": {
+      "label": "会议记录",
+      "icon": "🗒️",
+      "items": [
+        {
+          "id": "meet-001",
+          "title": "产品评审会议纪要_0315.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/产品评审会议纪要_0315.md",
+          "preview": "讨论v2.1新功能优先级，决议：智能搜索P0、文件协同P1、语音转写P2",
+          "tags": ["产品", "评审", "会议", "优先级", "v2.1"],
+          "modified": "2026-03-15",
+          "size": "4.2 KB"
+        },
+        {
+          "id": "meet-002",
+          "title": "技术方案讨论_0320.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/技术方案讨论_0320.md",
+          "preview": "搜索服务技术选型讨论，对比ES和Meilisearch，最终选择ES+向量检索方案",
+          "tags": ["技术", "方案", "讨论", "搜索", "ES", "选型", "会议"],
+          "modified": "2026-03-20",
+          "size": "5.8 KB"
+        },
+        {
+          "id": "meet-003",
+          "title": "周会纪要_0324.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/周会纪要_0324.md",
+          "preview": "本周进展：前端搜索页完成、后端接口联调中、设计稿评审通过。下周目标：集成测试",
+          "tags": ["周会", "纪要", "进展", "计划", "会议"],
+          "modified": "2026-03-24",
+          "size": "3.6 KB"
+        },
+        {
+          "id": "meet-004",
+          "title": "客户需求沟通_0310.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/客户需求沟通_0310.md",
+          "preview": "与天虹集团沟通定制需求，对方希望增加审批流程和数据看板功能",
+          "tags": ["客户", "需求", "沟通", "定制", "天虹", "会议"],
+          "modified": "2026-03-10",
+          "size": "3.1 KB"
+        },
+        {
+          "id": "meet-005",
+          "title": "季度OKR对齐_0305.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/季度OKR对齐_0305.md",
+          "preview": "Q1 OKR目标对齐会，O1：提升产品DAU至50万，O2：NPS达到60分，O3：完成v2.1发布",
+          "tags": ["OKR", "目标", "季度", "Q1", "对齐", "会议"],
+          "modified": "2026-03-05",
+          "size": "4.0 KB"
+        },
+        {
+          "id": "meet-006",
+          "title": "新人入职培训_0312.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/新人入职培训_0312.md",
+          "preview": "3月新人入职培训安排：公司文化介绍、产品概览、技术栈培训、导师制说明",
+          "tags": ["培训", "新人", "入职", "文化", "导师"],
+          "modified": "2026-03-12",
+          "size": "2.8 KB"
+        },
+        {
+          "id": "meet-007",
+          "title": "紧急故障复盘_0318.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/紧急故障复盘_0318.md",
+          "preview": "3月18日线上搜索服务P0故障复盘，根因：数据库连接池耗尽，修复耗时45分钟",
+          "tags": ["故障", "复盘", "P0", "搜索", "数据库", "紧急", "会议"],
+          "modified": "2026-03-18",
+          "size": "5.2 KB"
+        },
+        {
+          "id": "meet-008",
+          "title": "跨部门协作会_0325.md",
+          "type": "meeting_note",
+          "icon": "🗒️",
+          "path": "sample-files/meetings/跨部门协作会_0325.md",
+          "preview": "产品、研发、市场三部门协作会，对齐v2.1发布节奏和市场推广时间线",
+          "tags": ["跨部门", "协作", "发布", "推广", "v2.1", "会议"],
+          "modified": "2026-03-25",
+          "size": "3.9 KB"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "skill_name": "doc-assistant",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我总结一下这篇文章的要点。文件在 evals/files/sample-article.md",
+      "expected_output": "输出结构化的文档摘要，包含概述和关键要点",
+      "files": ["evals/files/sample-article.md"],
+      "assertions": [
+        "输出包含'文档摘要'标题",
+        "包含一句话概述",
+        "列出3-7个关键要点",
+        "要点涵盖医学影像、药物研发、挑战等核心主题",
+        "未添加原文没有的信息"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "根据这份销售报告，本季度销售额最高的产品线是哪个？增长情况如何？文件：evals/files/report.txt",
+      "expected_output": "基于文档内容回答问题，引用原文",
+      "files": ["evals/files/report.txt"],
+      "assertions": [
+        "正确识别A产品线为销售额最高（1520万元）",
+        "提到同比增长18%",
+        "引用了原文相关内容",
+        "未使用文档外的知识"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "帮我把这篇文章生成一个思维导图。文件：evals/files/sample-article.md",
+      "expected_output": "Markdown 层级列表格式的思维导图",
+      "files": ["evals/files/sample-article.md"],
+      "assertions": [
+        "输出使用Markdown无序列表格式",
+        "顶层节点为文档主题",
+        "包含主要应用场景和挑战等主要分支",
+        "层级深度不超过4层",
+        "每个节点表述简洁"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "把这个 JSON 文件转换为 YAML 格式。文件：evals/files/data.json",
+      "expected_output": "有效的 YAML 格式输出",
+      "files": ["evals/files/data.json"],
+      "assertions": [
+        "输出为有效的YAML格式",
+        "保留了所有原始数据",
+        "使用本地转换（不调用API）"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "把这个 CSV 文件转成 Markdown 表格。文件：evals/files/data.csv",
+      "expected_output": "Markdown 表格格式",
+      "files": ["evals/files/data.csv"],
+      "assertions": [
+        "输出为Markdown表格格式",
+        "包含表头和分隔行",
+        "所有7条数据完整保留",
+        "使用本地转换（不调用API）"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "帮我润色一下这份销售报告，用更正式的书面语。文件：evals/files/report.txt",
+      "expected_output": "润色后的正式文档",
+      "files": ["evals/files/report.txt"],
+      "assertions": [
+        "输出为润色后的完整文档",
+        "保留了原文的核心数据和信息",
+        "语言风格更加正式规范",
+        "未改变原文的事实性内容"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "用简短模式总结这份报告。文件：evals/files/report.txt，参数：--length short",
+      "expected_output": "简短的一段话摘要",
+      "files": ["evals/files/report.txt"],
+      "assertions": [
+        "输出为一段话概述",
+        "字数在50-150字之间",
+        "包含销售总额等核心数据"
+      ]
+    }
+  ]
+}

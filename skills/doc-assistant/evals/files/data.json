@@ -1,0 +1,41 @@
+{
+  "project": "智能文档管理系统",
+  "version": "2.1.0",
+  "team": {
+    "lead": "张三",
+    "members": ["李四", "王五", "赵六"],
+    "department": "技术部"
+  },
+  "milestones": [
+    {
+      "name": "需求分析",
+      "status": "completed",
+      "deadline": "2025-01-15",
+      "deliverables": ["需求文档", "原型设计"]
+    },
+    {
+      "name": "系统设计",
+      "status": "completed",
+      "deadline": "2025-02-28",
+      "deliverables": ["架构设计文档", "数据库设计", "API 设计"]
+    },
+    {
+      "name": "开发实现",
+      "status": "in_progress",
+      "deadline": "2025-06-30",
+      "deliverables": ["前端模块", "后端服务", "AI 模块"]
+    },
+    {
+      "name": "测试上线",
+      "status": "pending",
+      "deadline": "2025-08-31",
+      "deliverables": ["测试报告", "部署文档", "用户手册"]
+    }
+  ],
+  "tech_stack": {
+    "frontend": "React + TypeScript",
+    "backend": "Python + FastAPI",
+    "database": "PostgreSQL + Redis",
+    "ai": "OpenAI API + LangChain"
+  }
+}
